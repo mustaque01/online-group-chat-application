@@ -1,4 +1,5 @@
 # 🗨️ Group Chat Application - Complete Setup Guide
+<img width="1920" height="1080" alt="Screenshot 2025-09-26 165428" src="https://github.com/user-attachments/assets/ed8398af-a602-42bb-b46a-ebf08a028648" />
 
 ## 📋 Prerequisites
 - XAMPP installed (includes Apache, MySQL, PHP)
@@ -26,6 +27,7 @@
 5. Click **Create**
 6. Select the `chat_app` database
 7. Click **SQL** tab and run this query:
+<img width="1920" height="1080" alt="Screenshot 2025-09-26 165419" src="https://github.com/user-attachments/assets/65042da7-15eb-4ae2-96ec-7a9cd1589039" />
 
 ```sql
 CREATE TABLE chats (
