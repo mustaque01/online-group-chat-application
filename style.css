@@ -255,60 +255,63 @@ body {
     display: flex;
     gap: 15px;
     align-items: center;
-    background: rgba(255, 255, 255, 0.8);
-    padding: 8px;
+    background: #ffffff;
+    padding: 12px;
     border-radius: 35px;
     box-shadow: 
-        0 10px 25px rgba(0, 0, 0, 0.1),
-        0 0 0 1px rgba(255, 255, 255, 0.2);
-    border: 1px solid rgba(226, 232, 240, 0.3);
+        0 10px 25px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e2e8f0;
 }
 
 #username {
     flex: 0 0 160px;
-    padding: 14px 20px;
-    border: none;
+    padding: 16px 24px;
+    border: 2px solid #d1d5db;
     border-radius: 25px;
-    font-size: 14px;
+    font-size: 16px;
     outline: none;
-    background: rgba(79, 70, 229, 0.05);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    font-weight: 500;
-    color: #1e293b;
+    background: #ffffff;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #111827;
 }
 
 #username::placeholder {
-    color: #64748b;
-    font-weight: 400;
+    color: #6b7280;
+    font-weight: 500;
 }
 
 #username:focus {
-    background: rgba(79, 70, 229, 0.1);
-    transform: scale(1.02);
-    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+    background: #ffffff;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+    color: #111827;
 }
 
 #message {
     flex: 1;
-    padding: 14px 20px;
-    border: none;
+    padding: 16px 24px;
+    border: 2px solid #d1d5db;
     border-radius: 25px;
-    font-size: 14px;
+    font-size: 16px;
     outline: none;
-    background: rgba(248, 250, 252, 0.8);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    font-weight: 400;
-    color: #1e293b;
+    background: #ffffff;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    color: #111827;
 }
 
 #message::placeholder {
-    color: #64748b;
+    color: #6b7280;
+    font-weight: 500;
 }
 
 #message:focus {
-    background: rgba(248, 250, 252, 1);
-    transform: scale(1.01);
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+    background: #ffffff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    color: #111827;
 }
 
 #sendBtn {
